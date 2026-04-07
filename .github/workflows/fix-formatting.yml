@@ -34,7 +34,7 @@ jobs:
           version: ${{ env.PNPM_VERSION }}
 
       - name: Install formatter
-        run: pnpm install -D -w oxfmt
+        run: pnpm install -D -w oxfmt --ignore-scripts
 
       - name: Get changed files
         id: get-changed-files
